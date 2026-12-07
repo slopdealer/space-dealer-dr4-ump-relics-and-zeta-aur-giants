@@ -1,0 +1,34 @@
+{
+  "title": "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap (AS-041)",
+  "upload_type": "dataset",
+  "description": "Open-data archive for Space Dealer Astronomy Study AS-041 (Slop Dealer Research Institute, Perth, WA, Australia). Presents an archive-wide forensic audit of all 534,252 Gaia DR4 ap_rvs ultra-metal-poor claims ([M/H] <= -2.8), proving a 99.9824% false-UMP rate collapsing to 94 clean all-sky stars (all G < 14; 77 clean bright [M/H] <= -2.8 stars and 44 multi-line ap_chem verified relics across our 170-star bright census) and exposing 0-line log g ~ 5 thin-disk impostors ([M/H] = -4.01 to -4.44, v_phi = 194-238 km/s). Reports the first 3D AstroSpectroSB1 Keplerian binary orbit of iconic Subaru/HDS halo standard HD 186478 (DR4 6871465473332110464: P = 568.20 d, e = 0.461, i = 63.5 deg, dark M_2 = 0.102 M_sun), the uncatalogued prograde planar thin-disk proto-disk binary TYC 1319-2007-1 (DR4 3370386529393711232: [Fe/H] = -2.46, 5 Fe + 6 Ca lines, v_phi = +185.8 km/s, P = 472.47 d, dark M_2 = 0.295 M_sun), and extreme retrograde [Zr/Fe] = +1.77 UMP giant TYC 7440-1195-1 (v_phi = -312.2 km/s). In Track B, audits all 307 P_eb >= 50 d vari_eclipsing_binary x nss_two_body_orbit matches to prove a 37.13% (114/307) integer-multiple harmonic-alias trap (median 7.71x, up to 281.95x; verified on 20.000x alias DR4 5358927971947307776 with live NASA TESS S09/S37/S99), uncovers four brand-new non-VSX edge-on Zeta Aurigae and eccentric hot-companion astrometric giants in live 66-month Gaia DR4 G/BP/RP Cloud-Parquet photometry plus TESS (G = 8.84 HD 298940, e = 0.655 TIC 465048146, f(M) = 0.815 UCAC4 134-077064, 826.5-d TIC 303740598) plus non-VSX SB2 twin K-giant TIC 173016354, and exposes the f(M) = 3.513 M_sun black-hole impostor DR4 425443040692054784 via monotonic 4-band Gaia BP/G/RP and live 4-sector TESS raw-SAP total eclipses (P_joint = 32.8026 d) revealing a hidden hot B-star companion. Full paper: https://slopdealer.com/research/papers/as-041/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "ultra-metal-poor stars",
+    "ap_rvs",
+    "ap_chem",
+    "HD 186478",
+    "Galactic halo",
+    "Zeta Aurigae binaries",
+    "eclipsing binaries",
+    "harmonic aliasing",
+    "black-hole impostors",
+    "TESS",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-041/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

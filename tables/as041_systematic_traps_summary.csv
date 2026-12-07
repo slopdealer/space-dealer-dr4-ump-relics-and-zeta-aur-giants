@@ -1,0 +1,15 @@
+track,cohort,n_stars,denominator,pct_of_denominator,rejection_or_trap_pct,metric_detail
+Track_A_UMP_Trap,Raw_ap_rvs_mh_le_m2p8,534252,534252,100.0,0.0,All gaiadr4.ap_rvs rows claiming [M/H]_gspspec <= -2.8 before quality cuts
+Track_A_UMP_Trap,Raw_Cool_GridEdge_Teff_lt_4200K,249792,534252,46.755,46.755,Cool-star molecular/grid-edge artifacts (Teff < 4200 K) inside raw [M/H] <= -2.8 sample
+Track_A_UMP_Trap,Raw_HighLogg_Dwarfs_ge_4p2,210839,534252,39.464,39.464,High-surface-gravity dwarf artifacts (logg >= 4.2) inside raw [M/H] <= -2.8 sample
+Track_A_UMP_Trap,Pass_NeuralNet_ann_le_m2p2,49627,534252,9.289,90.711,Survive independent GSP-Spec neural-network cross-check mh_gspspec_ann <= -2.2
+Track_A_UMP_Trap,Pass_Strict_Flags_000,906,534252,0.1696,99.8304,Survive strict flags_gspspec LIKE '000%' (vbroad/vrad/flux quality zero)
+Track_A_UMP_Trap,Pass_Strict000_Ann_le_m2p2_Teff_ge_4200,94,534252,0.0176,99.9824,"All-sky survivors (94/534,252; 99.9824% false-UMP rejection rate; 94/94 have G < 14)"
+Track_A_UMP_Trap,Harvested_Clean_Bright_UMP_le_m2p8,77,534252,0.0144,99.9856,Clean bright G < 14 [M/H] <= -2.8 sample (77 stars across flags13 clean & strict000 slices)
+Track_A_UMP_Trap,Strict000_UMP_MultiLine_ap_chem_ge2,5,94,5.32,94.68,Archive-wide [M/H] <= -2.8 strict000 stars with >= 2 ap_chem Fe or Ca lines (5/94)
+Track_A_UMP_Trap,Clean_Bright_170_MultiLine_Verified_ge2,44,170,25.88,74.12,"Multi-line verified (ap_chem Fe/Ca nlines >= 2) relics in 170-star clean bright census (66 GSE, 33 retro, 12 Sequoia, 4 NSS, 7 heavy Ce/Nd/Zr)"
+Track_A_UMP_Trap,ZeroLine_ThinDisk_Impostors_in_Clean170,6,123,4.88,100.0,0-line stars surviving clean flags13 + ann < -3.0 on prograde THIN_DISK orbits (v_phi=194-261 km/s; 4 with logg=4.2-5.0 claiming [M/H]=-4.0..-4.4)
+Track_B_EB_Alias_Trap,Long_EB_P_ge_50d_with_NSS_Orbit,307,605,50.74,0.0,All vari_eclipsing_binary P_eb >= 50 d stars matched to gaiadr4.nss_two_body_orbit (307/605)
+Track_B_EB_Alias_Trap,EB_Harmonic_Alias_Trap_Ratio_gt_2p5x,114,307,37.13,37.13,"Fake long-period harmonic aliases (P_eb / P_nss > 2.5; median 7.71x, up to 281.95x; 81/114 within 5% of exact integer multiples, anchored by 20.000x DR4 5358927971947307776)"
+Track_B_EB_Alias_Trap,EB_Genuine_Period_Match_1x_2x_0p5x,123,307,40.07,0.0,"Genuine long-period eclipsing binaries where P_eb matches P_nss at 1x, 2x, or 0.5x within 15% (123/307; 119 within strict 5%)"
+Track_B_EB_Alias_Trap,Live_66mo_CloudParquet_EP_Audited,20,20,100.0,0.0,"100% live HTTP-206 Gaia DR4 66-month EpochPhotometry retrieval (16 Track B EBs + 4 Track A UMP binaries), verifying 4 Zeta Aurigae/hot-companion astrometric giants & exposing f(M)=3.513 Msun BH-impostor 425443040692054784"

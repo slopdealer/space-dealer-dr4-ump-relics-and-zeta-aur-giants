@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap (AS-041)"
+message: "If you use these Gaia DR4 ultra-metal-poor trap audits, 6D halo catalogs, HD 186478 3D orbit solutions, eclipsing-binary harmonic-alias audits, Zeta Aurigae giant catalogs, or verification scripts, please cite this study."
+type: dataset
+authors:
+  - family-names: Russell
+    given-names: Sean
+    affiliation: "Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia"
+date-released: 2026-12-07
+version: 1.0.0
+license: MIT
+url: "https://slopdealer.com/research/papers/as-041/"
+repository-code: "https://github.com/slopdealer/space-dealer-dr4-ump-relics-and-zeta-aur-giants"

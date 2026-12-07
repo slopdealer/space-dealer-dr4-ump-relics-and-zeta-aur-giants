@@ -1,0 +1,69 @@
+{
+  "study_id": "AS-041",
+  "title": "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap",
+  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "generated_utc": "2026-12-07T18:44:38Z",
+  "file_count": 12,
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 2777,
+      "sha256": "ee6a48bde5e94a27b11fdf8d45fe69bc445b755484b9106a906a1b55f690b9ce"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 832,
+      "sha256": "a339902396ed01c28355cabfe41fee00bffbd9ef0ebcda8d64860731cc106f38"
+    },
+    {
+      "path": "figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png",
+      "bytes": 1179086,
+      "sha256": "fcf7c514a68b2969bad3870b3cc326aafbe8907bdc28f074b6ebf954734a9b63"
+    },
+    {
+      "path": "figures/fig2_live_gaia_66m_zeta_aur_eclipses_and_bh_impostor.png",
+      "bytes": 890077,
+      "sha256": "771df352bd2749e6ee55b7de09668f651a483da414db8fffb4c864edd7d67561"
+    },
+    {
+      "path": "figures/gold12_ump_zeta_aur_cutout_sheet.png",
+      "bytes": 4418218,
+      "sha256": "2dd65fe5e8148c82a7363305d4bc074e82c41564ed6f011d589232009ae29e47"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1138,
+      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6158,
+      "sha256": "1f21a675bc3962e83b1c59582830f62ecb80494b1d1f3bf0190436953838f9f4"
+    },
+    {
+      "path": "tables/as041_long_ecc_ebs_119_audit.csv",
+      "bytes": 51289,
+      "sha256": "f8f9cde652302bbe820ff55809689524996e01338cc798a5fcf8478cf346940f"
+    },
+    {
+      "path": "tables/as041_systematic_traps_summary.csv",
+      "bytes": 2684,
+      "sha256": "9971312fedb444ee5f9478d6462b65ea167ed1fd3da6f02c84572a70c859944a"
+    },
+    {
+      "path": "tables/as041_ump_clean_120_6d_orbits.csv",
+      "bytes": 73114,
+      "sha256": "ae4b94343024c02b53bd62adb93eee2a7c92aa0ccba89ef75c35368b498e37cb"
+    },
+    {
+      "path": "tables/gold12_ump_relics_and_zeta_aur_giants.csv",
+      "bytes": 10226,
+      "sha256": "ae429294328a6f4b30c170a4f20f13a630fc969a7d8db7449058415dc1869962"
+    },
+    {
+      "path": "verify_as041.py",
+      "bytes": 13765,
+      "sha256": "e24c793ed7fc69fd825e81c318b8e7bd301246bac2fc23407d1e435277b676cf"
+    }
+  ]
+}

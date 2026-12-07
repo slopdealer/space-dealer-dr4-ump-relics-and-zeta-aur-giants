@@ -1,0 +1,37 @@
+# Space Dealer Study AS-041: The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 `ap_rvs`, First 3D Binary Orbit of Halo Standard `HD 186478`, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap
+
+**Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
+**Release Date:** 2026-12-07
+**Paper:** https://slopdealer.com/research/papers/as-041/
+**License:** MIT
+
+## Overview
+
+Open-data archive for Space Dealer Astronomy Study AS-041, combining two archive-wide Gaia Data Release 4 (DR4) systematic-trap audits with a visually verified Gold 12 flagship portfolio spanning ancient Galactic archaeology and long-period evolved eclipsing binaries.
+
+## Headline Scientific Findings
+
+1. **The 99.982% Fake Ultra-Metal-Poor Trap in Gaia DR4 `ap_rvs` (`534,252 -> 94 -> 44`):** Out of `534,252` stars in `gaiadr4.ap_rvs` reporting `[M/H]_gspspec <= -2.8`, `46.76%` (`249,792`) fail `T_eff >= 4,200 K`, `39.46%` (`210,839`) are high-gravity dwarfs (`log g >= 4.2`), `90.71%` fail the neural-network cross-check `mh_gspspec_ann <= -2.2`, and `99.830%` fail strict `flags_gspspec LIKE '000%'`, leaving only `94` all-sky clean stars (all `G < 14`; `99.9824%` false rate; `77` bright `[M/H] <= -2.8` stars in our `170`-star clean bright census). Even after clean `13`-character flags and `mh_gspspec_ann < -3.1`, `0-line` `log g = 4.24-5.02` dwarfs claiming `[M/H] = -4.01 to -4.44` (`DR4 1855790948400803072`, `2067176594317015040`, `3035156635362223104`, `938280445271092480`) sit on circular prograde `THIN_DISK` orbits (`v_phi = 194.2-237.8 km/s`), proving direct multi-line `ap_chem nlines >= 2` verification (`44` relics across the `170`-star census; `5/94` in strict `'000%'` `[M/H] <= -2.8`) is mandatory.
+2. **First 3D `AstroSpectroSB1` Binary Orbit of Halo Standard `HD 186478` & Ancient Proto-Disk Binary `TYC 1319-2007-1`:** Across `66` GSE, `33` retrograde halo, `12` Sequoia, and `7` heavy neutron-capture `Ce/Nd/Zr` relics, iconic `G = 8.83` Subaru/HDS halo standard `HD 186478` (`DR4 6871465473332110464`, `[M/H] = -2.95`, `4 Fe + 4 Ca` lines, `[alpha/Fe] = +0.55`, `v_phi = -105.2 km/s`) receives its first 3D Keplerian `AstroSpectroSB1` orbit (`P = 568.20 d`, `e = 0.461`, `i = 63.51 +/- 5.76 deg`, `a_0 / a_1 = 1.115`, dark `M_2 = 0.102 [0.088, 0.117] M_sun`). Uncatalogued giant `TYC 1319-2007-1` (`DR4 3370386529393711232`, `0` SIMBAD refs, `G = 10.18`, `[Fe/H] = -2.46`, `5 Fe + 6 Ca` lines) is the sole multi-line verified `THIN_DISK` proto-disk star (`v_phi = +185.8 km/s`, `V_R = -0.2`, `V_Z = -1.8 km/s`) and hosts a 3D `AstroSpectroSB1` dark companion (`P = 472.47 d`, `e = 0.276`, `i = 116.14 deg`, `M_2 = 0.295 M_sun`), joined by extreme retrograde `[Zr/Fe] = +1.77` UMP giant `TYC 7440-1195-1` (`v_phi = -312.2 km/s`), `HD 115444` (`[Fe/H] = -3.02`, GSE), `TYC 3407-1352-1` (`[Fe/H] = -3.24`), and dual `Ce/Zr`-rich `HD 21022`.
+3. **The 37.1% (`114/307`) Long-Period EB Harmonic-Alias Trap & Four Brand-New Non-VSX Zeta Aurigae Astrometric Giants:** Among `307` `P_eb >= 50 d` `vari_eclipsing_binary x nss_two_body_orbit` matches, `114` (`37.13%`) are fake integer-harmonic aliases (`P_eb / P_nss > 2.5`, median `7.71x`, up to `281.95x`), proven directly on `20.000x` alias `DR4 5358927971947307776` (`674.99 d` vs `33.750 d`, `e = 0.760`) via live NASA TESS Sectors 9, 37, and 99. Direct 66-month Gaia DR4 `G/BP/RP` Cloud-Parquet light curves (`20/20 = 100%`) plus live NASA TESS confirm four brand-new non-VSX edge-on (`i = 82.4-90.4 deg`) Zeta Aurigae / hot-companion astrometric giants (`G = 8.84` `HD 298940` `P = 274.76 d` with 4 flat `+0.187 mag` reddening cycles + TESS S63 `739 ppm` & S10 ingress; `TIC 465048146` `P = 507.54 d, e = 0.655`; `UCAC4 134-077064` `P = 627.25 d, f(M) = 0.815`; `TIC 303740598` `P = 826.53 d, e = 0.490` with both primary & phase-`0.12` secondary eclipses) plus non-VSX twin K-giant `SB2` `TIC 173016354` (`P = 99.33 d`, `1.85 + 1.81 M_sun`, `+0.646 mag` eclipse).
+4. **Four-Band Exposure of the `f(M) = 3.513 M_sun` BH-Impostor `DR4 425443040692054784`:** Mimicking a `6.60 M_sun` dormant black hole in `EclipsingSpectroSB1` (`P = 32.826 d`), `UCAC4 748-005811` is exposed by 66-month Gaia `BP/G/RP` plus four live NASA TESS raw-SAP sectors (`S17, S18, S58, S85`, erased by QLP spline detrending, refining the 9-year joint period to `P_joint = 32.8026 d`) exhibiting a monotonic blue-to-red total-eclipse thermal spectrum (`BP +0.155`, `G +0.109`, `RP +0.081`, `TESS-SAP +0.084 mag`, reddening `+0.074 mag`) produced by a luminous hidden B-type companion.
+
+## Contents
+
+- `tables/gold12_ump_relics_and_zeta_aur_giants.csv`: Gold 12 flagship portfolio (`source_id`, ICRS coordinates, sky-atlas headlines/summaries, chemistry, 3D orbits, 66-month eclipse metrics, isolation, and cutout metrics).
+- `tables/as041_ump_clean_120_6d_orbits.csv`: Complete `120`-star enriched bright UMP/VMP catalog with `ap_chem` line counts, `0-line` thin-disk impostor tags, and 6D Galactocentric orbits.
+- `tables/as041_long_ecc_ebs_119_audit.csv`: Complete `119`-star enriched long-period eccentric eclipsing-binary catalog with harmonic-alias ratios and 66-month eclipse diagnostics.
+- `tables/as041_systematic_traps_summary.csv`: Quantitative cohort statistics for the `99.982%` UMP trap and `37.13%` EB harmonic-alias trap.
+- `figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png`: UMP trap funnel, 6D Toomre separation, and `37.1%` EB harmonic-alias audit (`300 DPI`).
+- `figures/fig2_live_gaia_66m_zeta_aur_eclipses_and_bh_impostor.png`: Live 66-month Gaia DR4 `G/(BP-RP)` & NASA TESS phase-folded eclipses for three brand-new Zeta Aurigae giants and the `f(M) = 3.51 M_sun` BH-impostor (`300 DPI`).
+- `figures/gold12_ump_zeta_aur_cutout_sheet.png`: Gold 12 `30" x 30"` `DSS2-color` optical sky cutout showcase (`300 DPI`, `min pixel_std = 57.65`, zero blank tiles).
+- `verify_as041.py`: Standalone pure-Python-standard-library 16-check verification suite (`python verify_as041.py`).
+- `manifest.json`: SHA-256 integrity manifest for all release files.
+
+## Quick Verification
+
+```bash
+python verify_as041.py
+```
+
+Expected result: `16/16 PASS`.
