@@ -9,6 +9,8 @@
 
 > **Correction notice (9 December 2026).** 4 objects are relabelled after a SIMBAD re-check; prior designations are credited for 3 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Standard checks notice (9 December 2026).** Notes are added for 3 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-041, combining two archive-wide Gaia Data Release 4 (DR4) systematic-trap audits with a visually verified Gold 12 flagship portfolio spanning ancient Galactic archaeology and long-period evolved eclipsing binaries.
@@ -53,6 +55,16 @@ An error was found in the automated SIMBAD lookup used across this programme: it
 | `6871465473332110464` | HD 186478 | HD 186478 | spectroscopic binary | 172 | Status unchanged. Named in the original text as HD 186478. |
 | `6053826433175929856` | UCAC4 134-077064 | UCAC4 134-077064 | spectroscopic binary | 1 | Status unchanged. |
 | `425443040692054784` | UCAC4 748-005811 | UCAC4 748-005811 | spectroscopic binary | 1 | Status unchanged. |
+
+## Standard checks notice (9 December 2026)
+
+Every catalogue object of this programme has been re-examined with a set of standard astronomical checks: orbit and velocity consistency, lens geometry, contamination of the image by neighbouring sources, and comparison with catalogues published by other groups. 3 objects of this study are affected: for **3** a note is added and the status is unchanged. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/standard_checks_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | Note |
+| --- | --- | --- | --- |
+| `5242136261990801152` | TIC 465048146 | Unchanged: Gold Discovery | The Zeta Aurigae class requires spectral evidence of a hot companion, which is not yet available. A neighbouring Gaia source lies 3.49 arcsec away (2.51 mag fainter), close enough for blended light to affect this object's photometry. |
+| `5356899888396864768` | HD 298940 | Unchanged: Gold Discovery | The Zeta Aurigae class requires spectral evidence of a hot companion, which is not yet available; the astrometric orbit narrowly fails the published Gaia reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 70.0 against 72.8 needed), so it is a lower-confidence orbit. |
+| `6053826433175929856` | UCAC4 134-077064 | Unchanged: Gold Discovery | A spectroscopic orbit with a 632 day period was already published in Gaia DR3 (Gaia Collaboration 2023); the eclipses and the hot companion are new here. A neighbouring Gaia source lies 3.53 arcsec away (2.46 mag fainter), close enough for blended light to affect this object's photometry. |
 
 ## Acknowledgements
 
