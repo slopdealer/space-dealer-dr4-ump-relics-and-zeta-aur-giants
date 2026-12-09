@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2702,
-      "sha256": "d4b63eedff1699059d74da79ae3b60427bc5717ae2d7ae79051fe936568d2b10"
+      "bytes": 1930,
+      "sha256": "8ad55cb4e94d624bedd4a6228f48a461b9ca9fc8bda63628b1c744a50f23679d"
     },
     {
       "path": "CITATION.cff",
       "bytes": 767,
-      "sha256": "088d94f5c7649b0e44105e4dfb4aaa6f9b2e1ef7031a3d4c14ff771c63b4a9de"
+      "sha256": "2cc1bdaea6c0d449e40e5b4ba5f2af3e75fcbfda0ba09a3d466eab1f1cd89487"
     },
     {
       "path": "figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png",
