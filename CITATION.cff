@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap (AS-041)"
+title: "Unreliable Ultra-Metal-Poor Values in Gaia DR4 ap_rvs, a Gaia Orbit for HD 186478, and Long-Period Eclipsing Giant Binaries Not in VSX (AS-041)"
 message: "If you use these Gaia DR4 ultra-metal-poor trap audits, 6D halo catalogs, HD 186478 3D orbit solutions, eclipsing-binary harmonic-alias audits, Zeta Aurigae giant catalogs, or verification scripts, please cite this study."
 type: dataset
 authors:

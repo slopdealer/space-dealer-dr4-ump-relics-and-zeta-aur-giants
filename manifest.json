@@ -7,13 +7,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 2777,
-      "sha256": "ee6a48bde5e94a27b11fdf8d45fe69bc445b755484b9106a906a1b55f690b9ce"
+      "bytes": 2702,
+      "sha256": "d4b63eedff1699059d74da79ae3b60427bc5717ae2d7ae79051fe936568d2b10"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 832,
-      "sha256": "a339902396ed01c28355cabfe41fee00bffbd9ef0ebcda8d64860731cc106f38"
+      "bytes": 767,
+      "sha256": "088d94f5c7649b0e44105e4dfb4aaa6f9b2e1ef7031a3d4c14ff771c63b4a9de"
     },
     {
       "path": "figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png",
@@ -37,8 +37,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 9526,
-      "sha256": "e1b41efe63b3be1e4ba065a6b62975ee3673166ef89ce7e541c56d59f4731727"
+      "bytes": 10077,
+      "sha256": "b3e5304c54acc31621bd5b2d36e4cca1150d8ed4cb745c8369d73aa0647ecd46"
     },
     {
       "path": "tables/as041_long_ecc_ebs_119_audit.csv",
