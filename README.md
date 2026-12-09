@@ -5,6 +5,8 @@
 **Paper:** https://slopdealer.com/research/papers/as-041/
 **License:** MIT
 
+> **Correction notice (9 December 2026).** 4 objects are relabelled after a SIMBAD re-check; prior designations are credited for 3 catalogued objects. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-041, combining two archive-wide Gaia Data Release 4 (DR4) systematic-trap audits with a visually verified Gold 12 flagship portfolio spanning ancient Galactic archaeology and long-period evolved eclipsing binaries.
@@ -35,3 +37,17 @@ python verify_as041.py
 ```
 
 Expected result: `16/16 PASS`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 7 objects with a specific SIMBAD type or at least five references: **4** are already known in the literature as the same kind of object and are now listed as independent recoveries, not discoveries; **3** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. Objects marked as named in the original text were already identified by a prior designation in this paper; for those, only the catalogue label changes. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `1474455748663044736` | HD 115444 | HD 115444 | chemically peculiar star | 257 | **Known Object (Independent Recovery).** Already in the literature as classic r-process-rich very metal-poor halo giant HD 115444 (SIMBAD: HD 115444, 257 references). This row is an independent recovery, not a new discovery. Named in the original text as HD 115444. |
+| `5053597922229011456` | HD 21022 | HD 21022 | chemically peculiar star | 50 | **Known Object (Independent Recovery).** Already in the literature as metal-poor retrograde halo star in the Kapteyn moving group (SIMBAD: HD 21022, 50 references). This row is an independent recovery, not a new discovery. Named in the original text as HD 21022. |
+| `927340858625174656` | TYC 3407-1352-1 | TYC 3407-1352-1 | chemically peculiar star | 17 | **Known Object (Independent Recovery).** Already in the literature as very metal-poor giant in Subaru/IRD and NLTE VMP studies (SIMBAD: TYC 3407-1352-1, 17 references). This row is an independent recovery, not a new discovery. Named in the original text as TYC 3407-1352-1. |
+| `6749102714060650880` | TYC 7440-1195-1 | TYC 7440-1195-1 | chemically peculiar star | 17 | **Known Object (Independent Recovery).** Already in the literature as R-Process Alliance r-process-enhanced metal-poor giant (SIMBAD: TYC 7440-1195-1, 17 references). This row is an independent recovery, not a new discovery. Named in the original text as TYC 7440-1195-1. |
+| `6871465473332110464` | HD 186478 | HD 186478 | spectroscopic binary | 172 | Status unchanged. Named in the original text as HD 186478. |
+| `6053826433175929856` | UCAC4 134-077064 | UCAC4 134-077064 | spectroscopic binary | 1 | Status unchanged. |
+| `425443040692054784` | UCAC4 748-005811 | UCAC4 748-005811 | spectroscopic binary | 1 | Status unchanged. |
