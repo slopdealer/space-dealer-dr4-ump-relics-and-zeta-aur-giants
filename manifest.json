@@ -3,17 +3,17 @@
   "title": "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "generated_utc": "2026-12-07T18:44:38Z",
-  "file_count": 12,
+  "file_count": 14,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1930,
-      "sha256": "8ad55cb4e94d624bedd4a6228f48a461b9ca9fc8bda63628b1c744a50f23679d"
+      "bytes": 1918,
+      "sha256": "9ed73513347bb402b8e25444dff3212081e8faf3b234fd1c488e6a26bc22f8d7"
     },
     {
       "path": "CITATION.cff",
       "bytes": 767,
-      "sha256": "2cc1bdaea6c0d449e40e5b4ba5f2af3e75fcbfda0ba09a3d466eab1f1cd89487"
+      "sha256": "67085ac999ba3a78b562511f18621fc37d2b86b9cab587f6c3538c3af0690952"
     },
     {
       "path": "figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png",
@@ -31,14 +31,19 @@
       "sha256": "2dd65fe5e8148c82a7363305d4bc074e82c41564ed6f011d589232009ae29e47"
     },
     {
+      "path": "figures/lightcurve_check_20261210.png",
+      "bytes": 195612,
+      "sha256": "b52ed03580c806b911c28dbfac61bb0729a40bd8a5fca1b423bf908bccb2de18"
+    },
+    {
       "path": "LICENSE",
       "bytes": 1138,
       "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
     },
     {
       "path": "README.md",
-      "bytes": 12237,
-      "sha256": "0aa4a024eb1db441266a094d7ee7e8ae7f0d59a0764354f57e58a47992d6ee39"
+      "bytes": 15500,
+      "sha256": "0c539cd719e026c72938a7acc92d244a3be22dda1e2640ea439c41a65b4409e9"
     },
     {
       "path": "tables/as041_long_ecc_ebs_119_audit.csv",
@@ -59,6 +64,11 @@
       "path": "tables/gold12_ump_relics_and_zeta_aur_giants.csv",
       "bytes": 10226,
       "sha256": "ae429294328a6f4b30c170a4f20f13a630fc969a7d8db7449058415dc1869962"
+    },
+    {
+      "path": "tables/lightcurve_check_20261210.csv",
+      "bytes": 533,
+      "sha256": "ced1ca6a984f822685871b98dcbf47c8562e7d2c9e5ed085670ccf22729ef2a6"
     },
     {
       "path": "verify_as041.py",

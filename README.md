@@ -11,6 +11,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 3 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `tables/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Light-curve check (10 December 2026).** Gaia DR4 epoch photometry contains eclipses of HD 298940 and TIC 465048146. In both systems the eclipsed star is bluer than the giant, but not clearly as blue as the B-type companion that defines a zeta Aurigae system. See the [section in this file](#light-curve-check-10-december-2026), `tables/lightcurve_check_20261210.csv` and `figures/lightcurve_check_20261210.png`. Archived versions before 1.2.0 predate this check.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-041, combining two archive-wide Gaia Data Release 4 (DR4) systematic-trap audits with a visually verified Gold 12 flagship portfolio spanning ancient Galactic archaeology and long-period evolved eclipsing binaries.
@@ -65,6 +67,29 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `5242136261990801152` | TIC 465048146 | Unchanged: Gold Discovery | The Zeta Aurigae class requires spectral evidence of a hot companion, which is not yet available. A neighbouring Gaia source lies 3.49 arcsec away (2.51 mag fainter), close enough for blended light to affect this object's photometry. |
 | `5356899888396864768` | HD 298940 | Unchanged: Gold Discovery | The Zeta Aurigae class requires spectral evidence of a hot companion, which is not yet available; the astrometric orbit narrowly fails the published Gaia reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 70.0 against 72.8 needed), so it is a lower-confidence orbit. |
 | `6053826433175929856` | UCAC4 134-077064 | Unchanged: Gold Discovery | A spectroscopic orbit with a 632 day period was already published in Gaia DR3 (Gaia Collaboration 2023); the eclipses and the hot companion are new here. A neighbouring Gaia source lies 3.53 arcsec away (2.46 mag fainter), close enough for blended light to affect this object's photometry. |
+
+## Light-curve check (10 December 2026)
+
+Gaia DR4 epoch photometry (G, BP and RP, 2014 to 2019) contains in-eclipse measurements of two of the long-period eclipsing giant binaries of this study.
+
+HD 298940 (Gaia DR4 `5356899888396864768`, Gaia orbital period 274.76 +/- 0.86 d) is caught in eclipse on four visits, at MJD 57226.3, 57776.3, 58321.2 and 58599.5. These fall 2, 4 and 5 orbital periods after the first visit, within about 4 days, and the eclipse depth is the same on all four: 0.186 mag in G, 0.30 mag in BP and 0.11 mag in RP. A constant depth at different times within the eclipse suggests a total, flat-bottomed eclipse.
+
+TIC 465048146 (Gaia DR4 `5242136261990801152`, Gaia orbital period 507.5 +/- 2.4 d, eccentricity 0.66) is caught in eclipse on two visits, at MJD 58099.5 and 58596.6, also at the same depth: 0.19 mag in G, 0.30 mag in BP and 0.135 mag in RP. The visits are 497 d apart, 10 d less than the orbital period. Both visits fall within the eclipse if its flat bottom lasts at least about 10 days, which is possible when a giant eclipses a much smaller star. A well-sampled light curve through one eclipse would settle this. A Gaia source 3.5 arcsec away and 2.5 mag fainter may add light to the BP and RP measurements of this star.
+
+In both systems the eclipse removes a larger fraction of the blue light than of the red light, so the eclipsed star is bluer than the giant. If the eclipses are total, the eclipsed star supplies about 24 percent of the BP light and 10 to 12 percent of the RP light. Its colour is then BP-RP of about 0.3 for HD 298940 and 0.9 for TIC 465048146, before any correction for interstellar reddening, which is 1.0 to 1.2 mag bluer than the giant. This supports a companion hotter than the giant. It does not show the B-type companion that defines a zeta Aurigae system: the eclipsed stars look more like A or F stars unless the reddening is large. A spectrum is still needed to classify the companions.
+
+| star | gaia dr4 source id | period d | band | n in eclipse | depth mag | eclipse epochs mjd |
+| --- | --- | --- | --- | --- | --- | --- |
+| HD 298940 | 5356899888396864768 | 274.8 | G | 9 | 0.185 | 57226.33;57776.34;58321.15;58599.49 |
+| HD 298940 | 5356899888396864768 | 274.8 | BP | 8 | 0.301 | 57226.33;57776.34;58321.15;58599.49 |
+| HD 298940 | 5356899888396864768 | 274.8 | RP | 8 | 0.111 | 57226.33;57776.34;58321.15;58599.49 |
+| TIC 465048146 | 5242136261990801152 | 507.5 | G | 5 | 0.19 | 58099.47;58596.55 |
+| TIC 465048146 | 5242136261990801152 | 507.5 | BP | 5 | 0.302 | 58099.47;58596.55 |
+| TIC 465048146 | 5242136261990801152 | 507.5 | RP | 4 | 0.134 | 58099.47;58596.55 |
+
+Machine-readable copy: `tables/lightcurve_check_20261210.csv`.
+
+![Light-curve check, 10 December 2026](figures/lightcurve_check_20261210.png)
 
 ## Acknowledgements
 
