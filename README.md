@@ -13,6 +13,8 @@
 
 > **Light-curve check (10 December 2026).** Gaia DR4 epoch photometry contains eclipses of HD 298940 and TIC 465048146. In both systems the eclipsed star is bluer than the giant, but not clearly as blue as the B-type companion that defines a zeta Aurigae system. See the [section in this file](#light-curve-check-10-december-2026), `tables/lightcurve_check_20261210.csv` and `figures/lightcurve_check_20261210.png`. Archived versions before 1.2.0 predate this check.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Overview
 
 Open-data archive for Space Dealer Astronomy Study AS-041, combining two archive-wide Gaia Data Release 4 (DR4) systematic-trap audits with a visually verified Gold 12 flagship portfolio spanning ancient Galactic archaeology and long-period evolved eclipsing binaries.
@@ -90,6 +92,16 @@ In both systems the eclipse removes a larger fraction of the blue light than of 
 Machine-readable copy: `tables/lightcurve_check_20261210.csv`.
 
 ![Light-curve check, 10 December 2026](figures/lightcurve_check_20261210.png)
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `425443040692054784` | UCAC4 748-005811 | Gold Discovery | Also listed as an ATLAS variable (ATO J009.2188+59.4388; Heinze et al. 2018) with a 16.5 day period, about half the 32.8 day orbit. |
 
 ## Acknowledgements
 

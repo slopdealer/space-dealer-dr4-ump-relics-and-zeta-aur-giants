@@ -1,7 +1,7 @@
 {
   "title": "Unreliable Ultra-Metal-Poor Values in Gaia DR4 ap_rvs, a Gaia Orbit for HD 186478, and Long-Period Eclipsing Giant Binaries Not in VSX (AS-041)",
   "upload_type": "dataset",
-  "description": "Of 534,252 Gaia DR4 ap_rvs stars with [M/H] at or below -2.8, only 94 pass the GSP-Spec quality flags and further cuts, confirming the published advice to filter on those flags; known metal-poor giants such as HD 115444 and HD 21022 are recovered. Gaia DR4 adds an astrometric inclination to the known 551-day spectroscopic orbit of the halo star HD 186478, implying a companion of about 0.10 solar masses. The study also reports long-period eclipsing giant binaries with Gaia orbits that are not in VSX, shows with Gaia colours and TESS that the high mass function of UCAC4 748-005811 comes from a luminous companion, and finds 114 of 307 eclipsing-binary period matches with ratios above 2.5, which are period mismatches rather than demonstrated harmonic aliases. Version 1.2.0 (2026-12-10) adds a light-curve check in which Gaia DR4 epoch photometry contains eclipses of HD 298940 and TIC 465048146 and measures the colour of the eclipsed star. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-041/",
+  "description": "Of 534,252 Gaia DR4 ap_rvs stars with [M/H] at or below -2.8, only 94 pass the GSP-Spec quality flags and further cuts, confirming the published advice to filter on those flags; known metal-poor giants such as HD 115444 and HD 21022 are recovered. Gaia DR4 adds an astrometric inclination to the known 551-day spectroscopic orbit of the halo star HD 186478, implying a companion of about 0.10 solar masses. The study also reports long-period eclipsing giant binaries with Gaia orbits that are not in VSX, shows with Gaia colours and TESS that the high mass function of UCAC4 748-005811 comes from a luminous companion, and finds 114 of 307 eclipsing-binary period matches with ratios above 2.5, which are period mismatches rather than demonstrated harmonic aliases. Version 1.3.0 (2026-12-11) adds a catalogue audit notice: 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. It supersedes version 1.2.0. Full paper: https://slopdealer.com/research/papers/as-041/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -31,5 +31,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-10"
+  "publication_date": "2026-12-11"
 }
