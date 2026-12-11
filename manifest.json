@@ -3,17 +3,17 @@
   "title": "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap",
   "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
   "generated_utc": "2026-12-07T18:44:38Z",
-  "file_count": 14,
+  "file_count": 15,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1890,
-      "sha256": "cae93789b1102c2f70991ea8f73600c7ba43aea1b89d8d8314c106d70c047045"
+      "bytes": 1840,
+      "sha256": "187aec411f0dae840ebcdef7e2b9ecafe1e594cd19ce719380c05043d43df27d"
     },
     {
       "path": "CITATION.cff",
       "bytes": 767,
-      "sha256": "d71b98d141361af236d8672edb30f7afde21c990fb731cdd4a3cc2794a2b62ab"
+      "sha256": "9696a31d1b29ec6bf4e3ea2a9ab7f049310657c5b9c2af12638cfdd36979ee76"
     },
     {
       "path": "figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png",
@@ -74,6 +74,11 @@
       "path": "verify_as041.py",
       "bytes": 13841,
       "sha256": "11babaed23def94297a99f6dc258875287e7d429806e3a9da87f217edb1f823c"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 263,
+      "sha256": "a7ec8930469cb5c5edb5066ace74c968243249dd831fd1b7249fa9b64ac2afc0"
     }
   ]
 }
