@@ -1,19 +1,19 @@
 {
   "study_id": "AS-041",
   "title": "The 99.98% Fake Ultra-Metal-Poor Trap in Gaia DR4 ap_rvs, First 3D Binary Orbit of Halo Standard HD 186478, Non-VSX Zeta Aurigae Astrometric Giants, and the 37.1% Eclipsing-Binary Harmonic-Alias Trap",
-  "author": "Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)",
+  "author": "Space Dealer (Slop Dealer Research Institute, Perth, WA, Australia)",
   "generated_utc": "2026-12-07T18:44:38Z",
   "file_count": 15,
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1840,
-      "sha256": "187aec411f0dae840ebcdef7e2b9ecafe1e594cd19ce719380c05043d43df27d"
+      "bytes": 1839,
+      "sha256": "10205527205033dfd939fbb71b711fccc7be671c425c77cd3cc402a3dec953fb"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 767,
-      "sha256": "9696a31d1b29ec6bf4e3ea2a9ab7f049310657c5b9c2af12638cfdd36979ee76"
+      "bytes": 744,
+      "sha256": "bbb4ddf3841f23e8acd5398731503d5d339c66d4e6e4b758a9bc86ffbfd9d8c0"
     },
     {
       "path": "figures/fig1_ump_trap_6d_orbits_and_eb_alias_audit.png",
@@ -37,13 +37,13 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1138,
-      "sha256": "54889e8dc58429e9e9b8c21ccd831db22972f9009477d0301e287ecc8674b131"
+      "bytes": 1124,
+      "sha256": "93c1b643db4249137595eaad91e9b889a0ecd1da0d2f27a8444bc0e15564276e"
     },
     {
       "path": "README.md",
-      "bytes": 16766,
-      "sha256": "76d2e1812836ee63c238cd448aadaba721addcb716c0525ddc0defcf422d09b8"
+      "bytes": 16752,
+      "sha256": "1f59f6f54dc9c721f3f9a2bf0877630eb3fca645997a266894cfd2a2e04b7899"
     },
     {
       "path": "tables/as041_long_ecc_ebs_119_audit.csv",
@@ -72,8 +72,8 @@
     },
     {
       "path": "verify_as041.py",
-      "bytes": 13841,
-      "sha256": "11babaed23def94297a99f6dc258875287e7d429806e3a9da87f217edb1f823c"
+      "bytes": 13800,
+      "sha256": "36196eaffc9e537c14e2ca4ade91ade1ad6cdb9e377687c170fdecbd73a271e8"
     },
     {
       "path": "tables/catalogue_audit_20261211.csv",
